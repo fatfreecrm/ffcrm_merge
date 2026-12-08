@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/fatfreecrm/acts_as_commentable.git
-  revision: 5afc22f153da28c2c6f408a7fba9131bfc23c71a
+  revision: c9f7ed7cc4cbc9ccb581c0254473f8dd7a0e467f
   specs:
     acts_as_commentable (8.0.0)
       activerecord (>= 8.0, < 8.2)
